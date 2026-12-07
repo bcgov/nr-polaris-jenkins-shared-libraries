@@ -6,7 +6,10 @@ class Podman implements Serializable {
   /** Podman agent label for agent with restricted web access */
   static final String AGENT_LABEL_APP = "podman"
   /** Podman agent label for agent with no web access */
-  static final String AGENT_LABEL_DATA = "podman-data"
+  static final String AGENT_LABEL_FREIGHT = "podman-freight"
+
+  static final String AGENT_LABEL_LOAD = "podman-load"
+  static final String AGENT_LABEL_DMZ = "podman-nrcpod01"
 
   def script
   def env
